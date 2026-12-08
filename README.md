@@ -267,7 +267,7 @@ Modelul Nomic poate necesita descărcarea fișierelor sale de pe Hugging Face la
 
 **Ștefan Floroiu**
 
-Proiect realizat în cadrul cursului „Baze de date, de la NoSQL la Vector DBs (BDNSV)”.
+Proiect realizat în cadrul cursului „Baze de date, de la NoSQL la Vector DBs (BNDV)”.
 
 ## 11. Bibliografie și resurse tehnice
 
