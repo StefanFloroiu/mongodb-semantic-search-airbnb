@@ -1,0 +1,4 @@
+﻿Metoda,Timp_mediu_ms,Timp_minim_ms,Timp_maxim_ms
+BM25,8.92,6.92,12.92
+Atlas Vector Search,65.03,60.59,71.79
+Hybrid RRF,92.38,81.21,140.07

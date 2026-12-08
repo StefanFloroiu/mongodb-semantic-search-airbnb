@@ -1,0 +1,16 @@
+﻿Interogare,Metoda,Precision@5,Rezultate relevante,Complet relevante
+1,Semantic,1.0,5,2
+1,BM25,0.8,4,1
+1,Hybrid,0.8,4,2
+2,Semantic,1.0,5,4
+2,BM25,1.0,5,5
+2,Hybrid,1.0,5,5
+3,Semantic,0.6,3,2
+3,BM25,1.0,5,3
+3,Hybrid,0.8,4,1
+4,Semantic,1.0,5,2
+4,BM25,1.0,5,2
+4,Hybrid,1.0,5,2
+5,Semantic,0.8,4,2
+5,BM25,1.0,5,4
+5,Hybrid,1.0,5,3

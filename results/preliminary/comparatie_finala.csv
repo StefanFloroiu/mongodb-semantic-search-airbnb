@@ -1,0 +1,4 @@
+﻿Metoda,Precision_at_5_mediu,Rezultate_relevante_total,Complet_relevante_total,Procent_complet_relevante
+BM25,0.96,24,15,0.6
+Hybrid,0.92,23,13,0.52
+Semantic,0.88,22,12,0.48

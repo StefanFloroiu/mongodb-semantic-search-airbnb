@@ -1,0 +1,16 @@
+﻿Interogare,Metoda,Precision@5,Complet_relevante,Partial_relevante,Irelevante,Scor_total,Scor_mediu
+Calator singur,Atlas Vector Search,1.0,3,2,0,8,0.8
+Calator singur,BM25,0.8,3,1,1,7,0.7
+Calator singur,Hybrid RRF,1.0,4,1,0,9,0.9
+Casa pentru familie,Atlas Vector Search,1.0,2,3,0,7,0.7
+Casa pentru familie,BM25,0.8,2,2,1,6,0.6
+Casa pentru familie,Hybrid RRF,0.8,2,2,1,6,0.6
+Cazare accesibila,Atlas Vector Search,1.0,2,3,0,7,0.7
+Cazare accesibila,BM25,0.8,1,3,1,5,0.5
+Cazare accesibila,Hybrid RRF,0.8,1,3,1,5,0.5
+Apartament modern,Atlas Vector Search,1.0,1,4,0,6,0.6
+Apartament modern,BM25,1.0,0,5,0,5,0.5
+Apartament modern,Hybrid RRF,1.0,0,5,0,5,0.5
+Plaja si transport public,Atlas Vector Search,1.0,2,3,0,7,0.7
+Plaja si transport public,BM25,1.0,1,4,0,6,0.6
+Plaja si transport public,Hybrid RRF,1.0,2,3,0,7,0.7

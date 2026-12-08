@@ -1,0 +1,4 @@
+﻿Metoda,Timp mediu (ms),Timp minim (ms),Timp maxim (ms)
+Semantic,6.154,5.387,8.107
+BM25,0.977,0.877,1.664
+Hybrid,9.749,8.659,11.214

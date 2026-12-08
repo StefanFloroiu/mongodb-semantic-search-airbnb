@@ -1,0 +1,4 @@
+﻿Metoda,Evaluari,Precision_at_5,Complet_relevante,Scor_total,Scor_mediu
+Atlas Vector Search,"[2, 2, 2, 1, 1]",1.0,3,8,0.8
+BM25,"[1, 2, 0, 2, 2]",0.8,3,7,0.7
+Hybrid RRF,"[2, 2, 1, 2, 2]",1.0,4,9,0.9

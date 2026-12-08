@@ -1,0 +1,3 @@
+﻿Componenta,Timp mediu (ms),Timp minim (ms),Timp maxim (ms)
+Generare embedding Nomic,17.98,16.81,20.91
+MongoDB Atlas Vector Search,43.65,40.94,51.84
